@@ -8,7 +8,7 @@
 ## Matériel nécessaire ##
 
 * Un ordinateur avec le logiciel **Atelier Scientifique Physique**.
-* Une vidéo avec une bille métallique qui chute dans une éprouvette de 500 mL remplie d'huile.
+* Une vidéo avec une bille métallique qui chute dans une éprouvette de 500 mL remplie d'huile pour simuler la chute d'un parachutiste dans l'air.
 
 ## Étapes à suivre ##
 
@@ -26,7 +26,7 @@
     * Aller dans l'onglet **"Graphique"**.
     * Un menu déroulant se trouve à côté de l'**axe des abscisses (X)**.
     * Cliquer sur ce menu et choisir la grandeur **"X"** si elle n'est pas déjà sélectionnée.
-    * Le logiciel placera alors automatiquement la grandeur **"Y"** sur l'**axe des ordonnées (Y)**. Cliquer sur **"Y"** est une bascule pour faire apparaître les points (ils apparaissent sous forme de **+** peu visibles car de couleur vert clair) ou les cacher. 
+    * Le logiciel placera alors automatiquement la grandeur **"Y"** sur l'**axe des ordonnées (Y)**. Cliquer sur **"Y"** est une bascule qui fait apparaître ou disparaître les points (ils apparaissent sous forme de **+** peu visibles car de couleur vert clair). 
     * Utiliser le menu qui apparaît lorsque l'on clique sur la petite flèche à droite du **"Y"** pour remplacer les + verts par des points rouges bien plus visibles. 
 
 3.  **Réglage manuel de la fenêtre de visualisation**
