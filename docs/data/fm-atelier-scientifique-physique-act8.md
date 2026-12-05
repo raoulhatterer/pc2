@@ -50,4 +50,4 @@
     * Répondre aux questions du TP.
 
 
-    [version pdf](./fm_Atelier_Scientifique_principe_inertieV2.pdf)
+    [version pdf](./fm_Atelier_Scientifique_principe_inertie.pdf)
