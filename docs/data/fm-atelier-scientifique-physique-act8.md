@@ -42,7 +42,7 @@
     * Clic droit sur le graphique > Vitesse et accélération (vous pouvez déplacer la petite fenêtre mais il faut la laisser ouverte).
     * Choisir "Vitesse seulement".
     * Rappel pour faire apparaître le vecteur vitesse en un point :  cliquer sur le point et, en même temps, appuyer sur la touche `Entrée`. 
-    * **Tracer les vecteurs vitesse pour 1 point sur 2** (échelle 1:40).
+    * **Tracer les vecteurs vitesse pour 1 point sur 2** (échelle 1:40 à régler en cliquant sur les petites flèches à droite de l'échelle).
     * Couleur des vecteurs : bleu foncé.
     * Menu `Affichage` > `Annotation d'une courbe` : Titre = Chute d'une bille dans de l'huile (vos noms).
     * Demander l'autorisation d'imprimer au professeur.
