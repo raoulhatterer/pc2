@@ -13,8 +13,8 @@
 ## Étapes à suivre ##
 
 1.  **Saisie des données dans le tableur à partir du pointage d'une vidéo**
-    * Lancez le logiciel — Choisir "Généraliste" puis valider avec OK — Continuer sans interface — Fermer l'astuce du jour.
-    * Rendez-vous dans l'onglet **"Traitement manuel"**.
+    * Lancer le logiciel — Choisir "Généraliste" puis valider avec OK — Continuer sans interface — Fermer l'astuce du jour.
+    * Se rendre dans l'onglet **"Traitement manuel"**.
     * Ouvrir la vidéo `chute_bille` qui se trouve dans `Ce PC > classes > ELEVES-...(votre classe)... > Physique Chimie > TP principe inertie parachute`.
     * Cliquer au pied de l'éprouvette pour fixer l'origine du repère à cet endroit.
     * Faire un cliquer-déplacer vertical de la graduation 50 à la graduation 500 pour indiquer le sens de l'axe vers le haut et indiquer l'échelle dans "Étalonnage vertical".
@@ -23,9 +23,9 @@
     * Arrêter le traitement avec le bouton rouge.
 
 2.  **Création du graphique**
-    * Allez dans l'onglet **"Graphique"**.
+    * Aller dans l'onglet **"Graphique"**.
     * Un menu déroulant se trouve à côté de l'**axe des abscisses (X)**.
-    * Cliquez sur ce menu et choisissez la grandeur **"X"** si elle n'est pas déjà sélectionnée.
+    * Cliquer sur ce menu et choisir la grandeur **"X"** si elle n'est pas déjà sélectionnée.
     * Le logiciel placera alors automatiquement la grandeur **"Y"** sur l'**axe des ordonnées (Y)**. Il faut cliquer sur **"Y"** pour faire apparaître les points (ils apparaissent sous forme de **+** peu visibles car verts clairs). 
     * Utiliser le menu qui apparaît lorsque l'on clique sur la petite flèche à droite du **"Y"** pour remplacer les + verts par des points rouges bien plus visibles. 
 
@@ -39,7 +39,7 @@
     * Répondre aux questions du TP.
     
 4.  **Vecteurs vitesse**
-    * Clic droit sur le graphique > Vitesse et accélération (vous pouvez déplacer la petite fenêtre mais il faut la laisser ouverte).
+    * Clic droit sur le graphique > Vitesse et accélération (déplacer la petite fenêtre est possible, mais il faut la laisser ouverte).
     * Choisir "Vitesse seulement".
     * Rappel pour faire apparaître le vecteur vitesse en un point :  cliquer sur le point et, en même temps, appuyer sur la touche `Entrée`. 
     * **Tracer les vecteurs vitesse pour 1 point sur 2** (échelle 1:40 à régler en cliquant sur les petites flèches à droite de l'échelle).
