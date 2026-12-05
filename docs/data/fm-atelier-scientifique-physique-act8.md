@@ -26,11 +26,12 @@
     * Allez dans l'onglet **"Graphique"**.
     * Un menu déroulant se trouve à côté de l'**axe des abscisses (X)**.
     * Cliquez sur ce menu et choisissez la grandeur **"X"** si elle n'est pas déjà sélectionnée.
-    * Le logiciel placera alors automatiquement la grandeur **"Y"** sur l'**axe des ordonnées (Y)**. Il faut cliquer sur **"Y"** pour faire apparaître les points.     
+    * Le logiciel placera alors automatiquement la grandeur **"Y"** sur l'**axe des ordonnées (Y)**. Il faut cliquer sur **"Y"** pour faire apparaître les points sous forme de + verts clairs. 
+    * Utiliser le menu qui apparaît lorsque l'on clique sur la petite flèche à droite du **"Y"** pour remplacer les + verts par des points rouges. 
 
 3.  **Réglage manuel de la fenêtre de visualisation**
     * Clic droit sur le graphique > Représentation.
-    * Représentation manuelle de -0,4 m à 0,4 m en abscisse et de 0 à 0,4 m en ordonnée.
+    * Représentation manuelle de -0,42 m à 0,42 m en abscisse et de 0 à 0,42 m en ordonnée.
     * Visualiser les différentes positions de la bille pointées lors de sa chute.
     * Menu `Affichage` > `Annotation d'une courbe` : Titre = Chute d'une bille dans de l'huile (vos noms).
     * Demander l'autorisation d'imprimer au professeur.
